@@ -1,4 +1,4 @@
-ローカルで編集
+Githubで編集
 # Git_study2
 
 
